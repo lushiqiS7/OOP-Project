@@ -1,0 +1,2 @@
+ShuttleID:S11,PassengerID:P01,Destination:School,ArrivalTime:715am
+ShuttleID:S02,PassengerID:P02,Destination:Residential01,ArrivalTime:935pm
